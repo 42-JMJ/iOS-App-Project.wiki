@@ -2,7 +2,8 @@
 
 2. [일정관리](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ibgiPySKHxe3YAOeO5k74K-_U3TpR24/edit?usp=sharing)
 
-3. [회의록](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+3. 회의록
+- [1주차 회의록](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 4. 유용한 자료모음
 - [깃허브 협업](https://github.com/42-JMJ/iOS-App-Project/wiki/4.-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%AA%A8%EC%9D%8C#seedling-%EA%B9%83%ED%97%88%EB%B8%8C-%ED%98%91%EC%97%85-%EB%B0%8F-%EB%B2%84%EC%A0%84%EA%B4%80%EB%A6%AC)
