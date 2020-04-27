@@ -4,6 +4,7 @@ __2.__ [__일정관리__](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ib
 
 __3. 회의록__
 - [1주차 회의록](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#cherries-4%EC%9B%94-20%EC%9D%BC-%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2주차 회의록](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 __4. 유용한 자료모음__
 - [앱기획/디자인](https://github.com/42-JMJ/iOS-App-Project/wiki/4.-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%AA%A8%EC%9D%8C#seedling-%EC%95%B1%EA%B8%B0%ED%9A%8D--%EB%94%94%EC%9E%90%EC%9D%B8)
