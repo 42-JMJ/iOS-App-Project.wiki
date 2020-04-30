@@ -1,5 +1,5 @@
-__1. 팀 소개__
-- [팀소개](https://github.com/42-JMJ/iOS-App-Project/wiki/1.-%ED%8C%80%EC%86%8C%EA%B0%9C(%EC%83%81%EC%84%B8))
+__1. 팀소개__
+- [팀 JMJ](https://github.com/42-JMJ/iOS-App-Project/wiki/1.-%ED%8C%80%EC%86%8C%EA%B0%9C(%EC%83%81%EC%84%B8))
 
 __2. 일정관리__
 - [Googledocs](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ibgiPySKHxe3YAOeO5k74K-_U3TpR24/edit?usp=sharing) _Ctrl+클릭_
