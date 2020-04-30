@@ -1,8 +1,8 @@
 __1. 팀소개__
 - [팀 JMJ](https://github.com/42-JMJ/iOS-App-Project/wiki/1.-%ED%8C%80%EC%86%8C%EA%B0%9C(%EC%83%81%EC%84%B8))
 
-__2. 프로젝트 개요__
-- ["1일1답" 프로젝트](https://github.com/42-JMJ/iOS-App-Project/wiki/2.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
+__2. 개요__
+- [프로젝트: 1일1답](https://github.com/42-JMJ/iOS-App-Project/wiki/2.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
 
 __3. 일정관리__
 - [Googledocs](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ibgiPySKHxe3YAOeO5k74K-_U3TpR24/edit?usp=sharing) _Ctrl+클릭_
