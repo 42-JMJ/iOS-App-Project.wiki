@@ -1,4 +1,4 @@
-__1. 팀소개__
+__1. 개요__
 - [팀 JMJ](https://github.com/42-JMJ/iOS-App-Project/wiki/1.-%ED%8C%80%EC%86%8C%EA%B0%9C(%EC%83%81%EC%84%B8))
 - [프로젝트: 1일1답](https://github.com/42-JMJ/iOS-App-Project/wiki/2.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
 
