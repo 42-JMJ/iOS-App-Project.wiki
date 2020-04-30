@@ -4,12 +4,12 @@ __1. 팀 소개__
 __2. 일정관리__
 - [Googledocs](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ibgiPySKHxe3YAOeO5k74K-_U3TpR24/edit?usp=sharing) _Ctrl+클릭_
 
-__3. 회의록__
+__3. 개발일지__
 - [1주차 회의록 모음](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#cherries-4%EC%9B%94-20%EC%9D%BC-%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2주차 회의록 모음](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - 3주차 회의록 모음
 
-__4. 유용한 자료모음__
+__4. 유용한 링크__
 - [앱기획/디자인](https://github.com/42-JMJ/iOS-App-Project/wiki/4.-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%AA%A8%EC%9D%8C#seedling-%EC%95%B1%EA%B8%B0%ED%9A%8D--%EB%94%94%EC%9E%90%EC%9D%B8)
 - [앱개발](https://github.com/42-JMJ/iOS-App-Project/wiki/4.-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%AA%A8%EC%9D%8C#seedling-%EC%95%B1%EA%B0%9C%EB%B0%9C)
 - [데이터베이스](https://github.com/42-JMJ/iOS-App-Project/wiki/4.-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%AA%A8%EC%9D%8C#seedling-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
