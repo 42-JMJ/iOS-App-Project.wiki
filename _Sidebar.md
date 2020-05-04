@@ -8,7 +8,7 @@ __2. 일정관리__
 __3. 개발일지__
 - [1주차 회의록 모음 (4/20~)](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#cherries-4%EC%9B%94-20%EC%9D%BC-%EC%9B%94) 
 - [2주차 회의록 모음 (4/27~)](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#lemon-4%EC%9B%94-27%EC%9D%BC-%EC%9B%94)
-- 3주차 회의록 모음 (5/4~)
+- [3주차 회의록 모음 (5/4~)](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#pineapple-5%EC%9B%94-4%EC%9D%BC-%EC%9B%94)
 
 __4. 컨벤션__
 - [코드 컨벤션](https://github.com/42-JMJ/iOS-App-Project/wiki/4.-%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98#gem-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
