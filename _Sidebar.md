@@ -1,11 +1,11 @@
-__1. 개요__
+__1. 팀 소개__
 - [팀 JMJ](https://github.com/42-JMJ/iOS-App-Project/wiki/1.-%ED%8C%80%EC%86%8C%EA%B0%9C(%EC%83%81%EC%84%B8))
+
+__2. 프로젝트 소개__
 - [프로젝트: 1일1답](https://github.com/42-JMJ/iOS-App-Project/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94#%EA%B8%B0%ED%9A%8D%EC%9D%98%EB%8F%84)
 
-__2. 일정관리__
-- [Googledocs](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ibgiPySKHxe3YAOeO5k74K-_U3TpR24/edit?usp=sharing) _Ctrl+클릭_
-
 __3. 개발일지__
+- [전체일정표](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ibgiPySKHxe3YAOeO5k74K-_U3TpR24/edit?usp=sharing) _Ctrl+클릭_
 - [1주차 회의록 모음 (4/20~)](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#cherries-4%EC%9B%94-20%EC%9D%BC-%EC%9B%94) 
 - [2주차 회의록 모음 (4/27~)](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#lemon-4%EC%9B%94-27%EC%9D%BC-%EC%9B%94)
 - [3주차 회의록 모음 (5/4~)](https://github.com/42-JMJ/iOS-App-Project/wiki/3.-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#watermelon-5%EC%9B%94-4%EC%9D%BC-%EC%9B%94)
