@@ -6,7 +6,7 @@ __1. 프로젝트 1일1답__
 __2. 협업환경__
 - [팀소개](https://github.com/42-JMJ/iOS-App-Project/wiki/JMJ%ED%8C%80%EC%86%8C%EA%B0%9C#%ED%8C%80%EC%86%8C%EA%B0%9C)
 - [개발환경](https://github.com/42-JMJ/iOS-App-Project/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#%EF%B8%8F-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
-- [협업 컨벤션](https://github.com/42-JMJ/iOS-App-Project/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98#gem-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [협업 컨벤션](https://github.com/42-JMJ/iOS-App-Project/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98#gem-%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 __3. 개발일지__
 - [전체일정보기](https://docs.google.com/spreadsheets/d/1o80Ur49F_Hm6ibgiPySKHxe3YAOeO5k74K-_U3TpR24/edit?usp=sharing) _Ctrl+클릭_
