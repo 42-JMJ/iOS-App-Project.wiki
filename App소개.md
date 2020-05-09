@@ -16,7 +16,7 @@
 <br>
 
 ## ☕ 사용자중심 순서도
-![dgrm](https://user-images.githubusercontent.com/60066472/81477613-a536e300-9253-11ea-8b22-ec8d87cf857e.png)
+![dgrm](https://user-images.githubusercontent.com/60066472/81477696-fcd54e80-9253-11ea-929b-67f8b4cdf9ae.png)
 <br>
 <br>
 
