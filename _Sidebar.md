@@ -1,6 +1,5 @@
 __1. 프로젝트 1일1답__
 - [App소개](https://github.com/42-JMJ/iOS-App-Project/wiki/App%EC%86%8C%EA%B0%9C)
-- 시연영상
 - [디자인 리소스](https://github.com/42-JMJ/iOS-App-Project/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EB%A6%AC%EC%86%8C%EC%8A%A4#-%EB%94%94%EC%9E%90%EC%9D%B8-%EB%A6%AC%EC%86%8C%EC%8A%A4)
 
 __2. 협업환경__
