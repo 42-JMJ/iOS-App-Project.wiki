@@ -10,9 +10,9 @@
     - '재밌자'고 모인 팀 _(42인트라아이디 이니셜에서 따옴)_
 
 - __팀원 (총 3인)__   
-    - :boy: __고재두__ [_jko_](https://github.com/nadarm) ★팀장★
+    - :boy: __nadarm__ [_jko_](https://github.com/nadarm) ★팀장★
         - 프로젝트 총괄, 데이터베이스, 소스 개발 담당
-    - :woman: __김미혜__ [_mihykim_](https://github.com/365kim)
+    - :woman: __365kim__ [_mihykim_](https://github.com/365kim)
         - 기록관리 총괄, 소스 개발 담당
-    - :man: __이준서__ [_junslee_](https://github.com/robolovo)     
+    - :man: __robolovo__ [_junslee_](https://github.com/robolovo)     
         - 디자인 총괄, 소스 개발 담당
